@@ -1,8 +1,187 @@
 {
   "source": "NVIDIA Blog",
   "total_articles": 18,
-  "updated_at": "2026-11-30 05:13:55",
+  "updated_at": "2026-12-01 13:08:10",
   "articles": [
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "date": "2026-12-01",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+      "author": "Soma Velayutham",
+      "categories": [
+        "AI",
+        "6G",
+        "AI-RAN",
+        "GTC 2026",
+        "Open Source",
+        "Physical AI",
+        "Telecommunications"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "date": "2026-12-01",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+      "author": "May Casterline",
+      "categories": [
+        "Accelerated Analytics",
+        "AI",
+        "Agentic AI",
+        "Artificial Intelligence",
+        "Climate",
+        "Customer Stories",
+        "GTC 2026",
+        "Inception",
+        "Jetson",
+        "Omniverse",
+        "Open Source",
+        "Physical AI",
+        "Science"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "date": "2026-12-01",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
+      "author": "Chris Porter",
+      "categories": [
+        "Research",
+        "Software",
+        "CUDA-X",
+        "Energy",
+        "GTC 2026",
+        "Omniverse"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "date": "2026-12-01",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+      "author": "Rory Kelleher",
+      "categories": [
+        "AI",
+        "Robotics",
+        "Agentic AI",
+        "AI for Good",
+        "Cosmos",
+        "GTC 2026",
+        "Healthcare and Life Sciences",
+        "Nemotron",
+        "Physical AI",
+        "Public Sector"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "date": "2026-12-01",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+      "author": "Deepu Talla",
+      "categories": [
+        "Robotics",
+        "Agriculture and Food",
+        "Artificial Intelligence",
+        "Cosmos",
+        "Customer Stories",
+        "GTC 2026",
+        "Industrial and Manufacturing",
+        "Isaac",
+        "Jetson",
+        "NVIDIA Halos",
+        "NVIDIA Holoscan",
+        "Omniverse",
+        "Open Source",
+        "Physical AI",
+        "Simulation and Design"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "date": "2026-12-01",
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+      "author": "Rev Lebaredian",
+      "categories": [
+        "AI",
+        "Artificial Intelligence",
+        "Customer Stories",
+        "Events",
+        "GTC 2026",
+        "Industrial and Manufacturing",
+        "Physical AI",
+        "Simulation"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "date": "2026-12-01",
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+      "author": "Kari Briski",
+      "categories": [
+        "AI",
+        "Agentic AI",
+        "Cybersecurity",
+        "NVIDIA NIM",
+        "Open Source",
+        "Trustworthy AI"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "date": "2026-12-01",
+      "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
+      "author": "Sam Stanwyck",
+      "categories": [
+        "AI Infrastructure",
+        "Research",
+        "Supercomputing",
+        "CUDA",
+        "GTC 2026",
+        "Quantum Computing"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "date": "2026-12-01",
+      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
+      "author": "Gerardo Delgado",
+      "categories": [
+        "AI",
+        "Agentic AI",
+        "Artificial Intelligence",
+        "DGX Spark",
+        "GTC 2026",
+        "Local AI",
+        "NVIDIA RTX",
+        "Open Source",
+        "RTX Spark"
+      ],
+      "collected_at": "2026-12-01 13:07:38"
+    },
     {
       "source": "NVIDIA Blog",
       "title": "Come for the Games, Stay for the Community With GeForce NOW",
@@ -15,7 +194,7 @@
         "Cloud Gaming",
         "GeForce NOW"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -37,7 +216,7 @@
         "NVIDIA Studio",
         "OpenShell"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -57,7 +236,7 @@
         "Nemotron",
         "NVIDIA Blackwell"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -76,7 +255,7 @@
         "Physical AI",
         "Simulation"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -90,7 +269,7 @@
         "Cloud Gaming",
         "GeForce NOW"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -109,7 +288,7 @@
         "Open Source",
         "RTX Spark"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -123,7 +302,7 @@
         "Events",
         "SC26"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -140,7 +319,7 @@
         "Local AI",
         "Open Source"
       ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -161,163 +340,7 @@
         "Industrial and Manufacturing",
         "NVIDIA Blackwell"
       ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-      "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-      "date": "2026-11-16",
-      "summary": "To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the switches to connect NVIDIA GB300 NVL72 racks with more than 10,000 GPUs, delivering […]",
-      "author": "Brian Sparks",
-      "categories": [
-        "Networking",
-        "Supercomputing",
-        "AI Factory",
-        "Artificial Intelligence",
-        "Hardware"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-      "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-      "date": "2026-11-16",
-      "summary": "Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors. Many of these centers use Slurm to run scientific supercomputing workloads, so expanding its support for quantum processors builds on familiar workflows […]",
-      "author": "Sam Stanwyck",
-      "categories": [
-        "AI Infrastructure",
-        "Hardware",
-        "Software",
-        "Supercomputing",
-        "Quantum Computing"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-      "date": "2026-11-16",
-      "summary": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic […]",
-      "author": "Shruti Koparkar",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Hardware",
-        "Networking",
-        "Software",
-        "Agentic AI",
-        "AI Training",
-        "CUDA",
-        "NVIDIA Vera Rubin"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-      "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-      "date": "2026-11-16",
-      "summary": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries […]",
-      "author": "Kibibi Moseley",
-      "categories": [
-        "AI Infrastructure",
-        "Hardware",
-        "Software",
-        "Supercomputing",
-        "CUDA-X",
-        "DGX Spark",
-        "Nemotron",
-        "Science"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-      "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-      "date": "2026-11-16",
-      "summary": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers […]",
-      "author": "Brett Murray",
-      "categories": [
-        "AI",
-        "Software",
-        "Supercomputing",
-        "Artificial Intelligence",
-        "CUDA",
-        "Developer Program",
-        "GPU Computing",
-        "High-Performance Computing",
-        "Science"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-      "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-      "date": "2026-11-16",
-      "summary": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next […]",
-      "author": "Dan Ernst",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Supercomputing",
-        "Agentic AI",
-        "CUDA-X",
-        "NVIDIA Vera Rubin",
-        "NVLink",
-        "Science"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-      "date": "2026-11-16",
-      "summary": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is “punching above its weight,” with Doosan Robotics, Hyundai […]",
-      "author": "NVIDIA Writers",
-      "categories": [
-        "AI",
-        "Agentic AI",
-        "AI Days",
-        "Deep Learning Institute",
-        "Events",
-        "Inception"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-      "url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
-      "date": "2026-11-13",
-      "summary": "From pediatric research to smart hospitals, AI is helping care teams spend less time on routine tasks and more time with patients. Health systems and startups are putting it to work across healthcare, from matching patients to clinical trials to supporting radiologists, hospital teams and patients at home. Clinicians stay at the center, reviewing AI […]",
-      "author": "NVIDIA Writers",
-      "categories": [
-        "AI",
-        "AI for Good",
-        "Healthcare and Life Sciences",
-        "Inception"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
-      "date": "2026-11-12",
-      "summary": "Rally the ranks this GFN Thursday. Warhammer 40,000: Dawn of War IV is coming to GeForce NOW, allowing players to experience the battle for Kronus through cloud gaming. There’s more on the horizon, with NVIDIA DLSS 5 technology coming to War Thunder and Where Winds Meet. Meanwhile, Dragon’s Dogma 2: Dark Arisen brings new tales […]",
-      "author": "GeForce NOW Community",
-      "categories": [
-        "Gaming",
-        "Cloud Gaming",
-        "GeForce NOW"
-      ],
-      "collected_at": "2026-11-30 05:13:22"
+      "collected_at": "2026-12-01 13:07:38"
     }
   ]
 }
