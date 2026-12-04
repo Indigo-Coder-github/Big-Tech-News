@@ -1,7 +1,7 @@
 {
   "source": "NVIDIA News",
-  "total_articles": 3,
-  "updated_at": "2026-12-03 22:54:12",
+  "total_articles": 2,
+  "updated_at": "2026-12-04 12:06:55",
   "articles": [
     {
       "source": "NVIDIA News",
@@ -13,31 +13,19 @@
       "categories": [
         "Blogs"
       ],
-      "collected_at": "2026-12-03 22:53:48"
+      "collected_at": "2026-12-04 12:06:33"
     },
     {
       "source": "NVIDIA News",
-      "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
-      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
       "date": "2026-12-01",
-      "summary": "Cerebras and NVIDIA today announced a multiyear strategic collaboration to bring NVIDIA accelerated computing and Dynamo inference software together with Cerebras’ ultrafast Wafer Scale Engine to accelerate AI agents with disaggregated inference.",
-      "author": "",
+      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
+      "author": "Gerardo Delgado",
       "categories": [
-        "Press Releases"
+        "Blogs"
       ],
-      "collected_at": "2026-12-03 22:53:49"
-    },
-    {
-      "source": "NVIDIA News",
-      "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
-      "date": "2026-12-01",
-      "summary": "NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing.",
-      "author": "",
-      "categories": [
-        "Press Releases"
-      ],
-      "collected_at": "2026-12-03 22:53:49"
+      "collected_at": "2026-12-04 12:06:33"
     }
   ]
 }

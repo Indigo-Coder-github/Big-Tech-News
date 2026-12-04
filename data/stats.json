@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03 22:54:12",
+  "updated_at": "2026-12-04 12:06:55",
   "total_sources": 15,
-  "total_articles": 377,
-  "articles_with_dates": 332,
-  "date_extraction_rate": "88.1%",
+  "total_articles": 376,
+  "articles_with_dates": 331,
+  "date_extraction_rate": "88.0%",
   "by_source": {
     "Amazon Science": {
       "count": 25,
       "with_dates": 25,
-      "latest_date": "2026-11-30"
+      "latest_date": "2026-12-04"
     },
     "Anthropic": {
       "count": 24,
@@ -66,8 +66,8 @@
       "latest_date": "2026-12-03"
     },
     "NVIDIA News": {
-      "count": 3,
-      "with_dates": 3,
+      "count": 2,
+      "with_dates": 2,
       "latest_date": "2026-12-02"
     },
     "OpenAI": {
