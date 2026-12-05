@@ -1,8 +1,37 @@
 {
   "source": "IBM Research",
   "total_articles": 20,
-  "updated_at": "2026-12-04 12:06:55",
+  "updated_at": "2026-12-05 05:17:24",
   "articles": [
+    {
+      "source": "IBM Research",
+      "title": "A lightweight way to steer AI models carries a hidden cost",
+      "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss",
+      "date": "2026-12-04",
+      "summary": "Activation steering can improve AI models without retraining, but those gains make models more vulnerable to jailbreaks.",
+      "author": "",
+      "categories": [
+        "AI",
+        "AI Transparency",
+        "Research",
+        "Trustworthy AI"
+      ],
+      "collected_at": "2026-12-05 05:17:20"
+    },
+    {
+      "source": "IBM Research",
+      "title": "IBM is open sourcing CoFrNets",
+      "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss",
+      "date": "2026-12-04",
+      "summary": "Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.",
+      "author": "",
+      "categories": [
+        "AI",
+        "Generative AI",
+        "Technical note"
+      ],
+      "collected_at": "2026-12-05 05:17:20"
+    },
     {
       "source": "IBM Research",
       "title": "First light brings High NA EUV research to Albany",
@@ -17,7 +46,7 @@
         "Next-Gen Fabrication",
         "Semiconductors"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -31,7 +60,7 @@
         "Explainer",
         "Quantum Software"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -42,10 +71,11 @@
       "author": "",
       "categories": [
         "AI",
+        "Cryptography",
         "Explainer",
         "Quantum Safe"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -58,7 +88,7 @@
         "Ponder This",
         "Puzzle"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -73,7 +103,7 @@
         "AI Models",
         "Release"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -88,7 +118,7 @@
         "Quantum Network",
         "Quantum Systems"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -104,7 +134,7 @@
         "Hardware Technology",
         "Sensing"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -118,7 +148,7 @@
         "Quantum Error Correction & Mitigation",
         "Quantum Systems"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -128,11 +158,12 @@
       "summary": "New open-source tool from IBM and AMD helps researchers evaluate quantum error-correction decoders at scale for future fault-tolerant quantum systems.",
       "author": "",
       "categories": [
+        "Quantum Error Correction & Mitigation",
         "Quantum Research",
         "Quantum Software",
         "Release"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -147,7 +178,7 @@
         "Quantum Research",
         "Spin Qubits"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -161,9 +192,10 @@
         "Quantum",
         "Quantum Architectures",
         "Quantum Error Correction & Mitigation",
-        "Research"
+        "Research",
+        "Superconducting Qubits"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -180,7 +212,7 @@
         "Quantum Software",
         "Quantum Systems"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -196,7 +228,7 @@
         "Quantum Software",
         "Quantum Systems"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -210,7 +242,7 @@
         "Quantum Error Correction & Mitigation",
         "Quantum Systems"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -220,12 +252,13 @@
       "summary": "From inference through gateways, agents, and policy controls, the Praxis Policy Engine is a programmable security guard for AI agents.",
       "author": "",
       "categories": [
+        "Agentic AI",
         "AI",
         "Data and AI Security",
         "Technical note",
         "Trustworthy AI"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -240,7 +273,7 @@
         "Quantum Network",
         "Quantum Systems"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -256,7 +289,7 @@
         "Sensing",
         "Sensor Devices"
       ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     },
     {
       "source": "IBM Research",
@@ -270,34 +303,7 @@
         "Quantum Community",
         "Quantum Network"
       ],
-      "collected_at": "2026-12-04 12:06:51"
-    },
-    {
-      "source": "IBM Research",
-      "title": "Ponder This Challenge - November 2026 - The SumSum",
-      "url": "https://research.ibm.com/blog/ponder-this-november-2026?utm_medium=rss&utm_source=rss",
-      "date": "2026-10-31",
-      "summary": "",
-      "author": "",
-      "categories": [
-        "Ponder This",
-        "Puzzle"
-      ],
-      "collected_at": "2026-12-04 12:06:51"
-    },
-    {
-      "source": "IBM Research",
-      "title": "How Zurich is shaping the future of algorithms, 70 years in",
-      "url": "https://research.ibm.com/blog/celebrating-70-years-ibm-research-europe?utm_medium=rss&utm_source=rss",
-      "date": "2026-10-29",
-      "summary": "As IBM's Zurich Lab turns 70, director Alessandro Curioni speaks about the celebrations, his work on Algorithms & Applications, and his vision for the future.",
-      "author": "",
-      "categories": [
-        "Algorithms",
-        "Computer Science",
-        "Q & A"
-      ],
-      "collected_at": "2026-12-04 12:06:51"
+      "collected_at": "2026-12-05 05:17:20"
     }
   ]
 }
