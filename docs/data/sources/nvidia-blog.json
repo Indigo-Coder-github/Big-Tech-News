@@ -1,8 +1,27 @@
 {
   "source": "NVIDIA Blog",
   "total_articles": 18,
-  "updated_at": "2026-12-10 12:07:00",
+  "updated_at": "2026-12-11 12:52:11",
   "articles": [
+    {
+      "source": "NVIDIA Blog",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "date": "2026-12-10",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+      "author": "NVIDIA Writers",
+      "categories": [
+        "Robotics",
+        "Agentic AI",
+        "Into the Omniverse",
+        "NVIDIA Isaac Sim",
+        "Omniverse",
+        "OpenUSD",
+        "Physical AI",
+        "Simulation"
+      ],
+      "collected_at": "2026-12-11 12:51:38"
+    },
     {
       "source": "NVIDIA Blog",
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -20,7 +39,7 @@
         "OpenShell",
         "RTX Spark"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -41,7 +60,7 @@
         "Robotics",
         "Simulation"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -64,7 +83,7 @@
         "NVIDIA Halos",
         "NVIDIA NeMo"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -82,7 +101,7 @@
         "GTC 2026",
         "NVIDIA Blackwell"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -98,7 +117,7 @@
         "Events",
         "GTC 2026"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -112,7 +131,7 @@
         "GTC 2026",
         "Quantum Computing"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -129,7 +148,7 @@
         "Healthcare and Life Sciences",
         "Science"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -147,7 +166,7 @@
         "Open Source",
         "Quantum Computing"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -169,7 +188,7 @@
         "Physical AI",
         "Robotics"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -192,7 +211,7 @@
         "NVIDIA NeMo",
         "Open Source"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -210,7 +229,7 @@
         "Open Source",
         "OpenShell"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -232,7 +251,7 @@
         "NVIDIA Rubin",
         "NVIDIA Vera"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -255,7 +274,7 @@
         "Open Source",
         "Physical AI"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -273,7 +292,7 @@
         "Physical AI",
         "Telecommunications"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -297,7 +316,7 @@
         "Physical AI",
         "Science"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -314,7 +333,7 @@
         "GTC 2026",
         "Omniverse"
       ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     },
     {
       "source": "NVIDIA Blog",
@@ -335,33 +354,7 @@
         "Physical AI",
         "Public Sector"
       ],
-      "collected_at": "2026-12-10 12:06:26"
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-      "date": "2026-12-01",
-      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-      "author": "Deepu Talla",
-      "categories": [
-        "Robotics",
-        "Agriculture and Food",
-        "Artificial Intelligence",
-        "Cosmos",
-        "Customer Stories",
-        "GTC 2026",
-        "Industrial and Manufacturing",
-        "Isaac",
-        "Jetson",
-        "NVIDIA Halos",
-        "NVIDIA Holoscan",
-        "Omniverse",
-        "Open Source",
-        "Physical AI",
-        "Simulation and Design"
-      ],
-      "collected_at": "2026-12-10 12:06:26"
+      "collected_at": "2026-12-11 12:51:38"
     }
   ]
 }
