@@ -1,8 +1,20 @@
 {
   "source": "Microsoft Research",
   "total_articles": 10,
-  "updated_at": "2026-12-14 11:38:08",
+  "updated_at": "2026-12-15 17:42:14",
   "articles": [
+    {
+      "source": "Microsoft Research",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "date": "2026-12-14",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails.",
+      "author": "Mark Russinovich",
+      "categories": [
+        "Research Blog"
+      ],
+      "collected_at": "2026-12-15 17:41:42"
+    },
     {
       "source": "Microsoft Research",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
@@ -13,7 +25,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -25,7 +37,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -37,7 +49,7 @@
       "categories": [
         "Microsoft Research Podcast"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -49,7 +61,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -61,7 +73,7 @@
       "categories": [
         "Microsoft Research Podcast"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -73,7 +85,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -85,7 +97,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -97,7 +109,7 @@
       "categories": [
         "Microsoft Research Podcast"
       ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     },
     {
       "source": "Microsoft Research",
@@ -109,19 +121,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-14 11:37:37"
-    },
-    {
-      "source": "Microsoft Research",
-      "title": "Microsoft Research Focus – Edition #97",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/",
-      "date": "2026-10-29",
-      "summary": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting.",
-      "author": "Sowbhagya Suresh",
-      "categories": [
-        "Microsoft Research Podcast"
-      ],
-      "collected_at": "2026-12-14 11:37:37"
+      "collected_at": "2026-12-15 17:41:42"
     }
   ]
 }
