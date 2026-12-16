@@ -1,8 +1,93 @@
 {
-  "updated_at": "2026-12-15 17:42:14",
+  "updated_at": "2026-12-16 10:37:53",
   "total_sources": 16,
-  "total_articles": 377,
+  "total_articles": 376,
   "preview_articles": [
+    {
+      "source": "OpenAI",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "author": "",
+      "categories": [],
+      "collected_at": "2026-12-16 10:37:39"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "author": "",
+      "categories": [
+        "Research"
+      ],
+      "collected_at": "2026-12-16 10:37:39"
+    },
+    {
+      "source": "OpenAI",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-15",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "author": "",
+      "categories": [
+        "Intelligence Age"
+      ],
+      "collected_at": "2026-12-16 10:37:39"
+    },
+    {
+      "source": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "author": "",
+      "categories": [
+        "Company"
+      ],
+      "collected_at": "2026-12-16 10:37:39"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "author": "",
+      "categories": [],
+      "collected_at": "2026-12-16 10:37:39"
+    },
+    {
+      "source": "Google Research",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "date": "2026-12-15",
+      "summary": "Algorithms & Theory",
+      "author": "",
+      "categories": [
+        "Algorithms & Theory",
+        "Generative AI",
+        "Machine Intelligence",
+        "Year in Review"
+      ],
+      "collected_at": "2026-12-16 10:37:16"
+    },
+    {
+      "source": "Google Blog AI",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15",
+      "summary": "a video showing the flow launch film",
+      "author": "Anika Ahluwalia",
+      "categories": [
+        "Google Labs",
+        "AI",
+        "Gemini"
+      ],
+      "collected_at": "2026-12-16 10:37:22"
+    },
     {
       "source": "Google Blog AI",
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -15,7 +100,7 @@
         "AI",
         "Gemini"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "Google Blog AI",
@@ -30,7 +115,7 @@
         "Google DeepMind",
         "Gemini"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "Google Blog AI",
@@ -43,29 +128,7 @@
         "AI",
         "Google Research"
       ],
-      "collected_at": "2026-12-15 17:41:44"
-    },
-    {
-      "source": "OpenAI",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "date": "2026-12-15",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "author": "",
-      "categories": [
-        "Company"
-      ],
-      "collected_at": "2026-12-15 17:42:01"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "date": "2026-12-15",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "author": "",
-      "categories": [],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "OpenAI",
@@ -75,7 +138,7 @@
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:39"
     },
     {
       "source": "OpenAI",
@@ -87,7 +150,7 @@
       "categories": [
         "Product"
       ],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:39"
     },
     {
       "source": "OpenAI",
@@ -99,7 +162,7 @@
       "categories": [
         "Company"
       ],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:39"
     },
     {
       "source": "OpenAI",
@@ -111,17 +174,7 @@
       "categories": [
         "Intelligence Age"
       ],
-      "collected_at": "2026-12-15 17:42:01"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "date": "2026-12-14",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "author": "",
-      "categories": [],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:39"
     },
     {
       "source": "OpenAI",
@@ -131,17 +184,7 @@
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:01"
-    },
-    {
-      "source": "OpenAI",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "date": "2026-12-14",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "author": "",
-      "categories": [],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:39"
     },
     {
       "source": "NVIDIA Blog",
@@ -160,7 +203,7 @@
         "NVIDIA NeMo",
         "Open Source"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "Microsoft Research",
@@ -172,7 +215,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Microsoft AI News",
@@ -186,7 +229,7 @@
         "AI",
         "Technology"
       ],
-      "collected_at": "2026-12-15 17:41:53"
+      "collected_at": "2026-12-16 10:37:30"
     },
     {
       "source": "DeepSeek",
@@ -198,7 +241,7 @@
       "categories": [
         "News"
       ],
-      "collected_at": "2026-12-15 17:42:05"
+      "collected_at": "2026-12-16 10:37:44"
     },
     {
       "source": "Amazon Science",
@@ -208,7 +251,7 @@
       "summary": "Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "Amazon Science",
@@ -218,7 +261,7 @@
       "summary": "Large language models write both the formal specifications and proofs of the protocol, and the Lean 4 theorem prover checks every step, accelerating protocol development.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "IBM Research",
@@ -233,7 +276,7 @@
         "Quantum Software",
         "Quantum-Centric Supercomputing"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "Microsoft AI News",
@@ -247,7 +290,7 @@
         "AI",
         "Technology"
       ],
-      "collected_at": "2026-12-15 17:41:53"
+      "collected_at": "2026-12-16 10:37:30"
     },
     {
       "source": "LG AI Research",
@@ -263,7 +306,7 @@
         "LG AI Research",
         "EXAONE Business Intelligence"
       ],
-      "collected_at": "2026-12-15 17:41:58"
+      "collected_at": "2026-12-16 10:37:35"
     },
     {
       "source": "LG AI Research",
@@ -279,19 +322,20 @@
         "LG AI Research",
         "EXAONE Business Intelligence"
       ],
-      "collected_at": "2026-12-15 17:41:59"
+      "collected_at": "2026-12-16 10:37:37"
     },
     {
-      "source": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "Google Research",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
       "date": "2026-12-11",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "Health & Bioscience",
       "author": "",
       "categories": [
-        "Product"
+        "Health & Bioscience",
+        "Machine Intelligence"
       ],
-      "collected_at": "2026-12-15 17:42:01"
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "Microsoft Research",
@@ -303,7 +347,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Microsoft AI News",
@@ -318,20 +362,7 @@
         "Technology",
         "Work & Life"
       ],
-      "collected_at": "2026-12-15 17:41:53"
-    },
-    {
-      "source": "Google Research",
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-      "date": "2026-12-11",
-      "summary": "Health & Bioscience",
-      "author": "",
-      "categories": [
-        "Health & Bioscience",
-        "Machine Intelligence"
-      ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:30"
     },
     {
       "source": "Google Blog AI",
@@ -343,7 +374,7 @@
       "categories": [
         "AI"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "Google Blog AI",
@@ -355,7 +386,7 @@
       "categories": [
         "AI"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "Google Blog AI",
@@ -368,7 +399,7 @@
         "Search",
         "AI"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "Google Blog AI",
@@ -383,7 +414,7 @@
         "Families",
         "Sustainability"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "NVIDIA Blog",
@@ -402,7 +433,7 @@
         "Physical AI",
         "Simulation"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "Microsoft AI News",
@@ -416,7 +447,7 @@
         "Accessibility",
         "AI"
       ],
-      "collected_at": "2026-12-15 17:41:53"
+      "collected_at": "2026-12-16 10:37:30"
     },
     {
       "source": "Amazon Science",
@@ -426,7 +457,7 @@
       "summary": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "Amazon Science",
@@ -436,7 +467,7 @@
       "summary": "New analysis shows that about 40% of AutomationBench’s 600 public tasks have verifier or instruction defects and need modification.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "IBM Research",
@@ -452,7 +483,7 @@
         "Responsible Technology",
         "Trustworthy AI"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "Google Blog AI",
@@ -467,7 +498,7 @@
         "Gemini",
         "Google DeepMind"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "Google Blog AI",
@@ -481,7 +512,7 @@
         "AI",
         "Google in Africa"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:22"
     },
     {
       "source": "IBM Research",
@@ -496,21 +527,22 @@
         "Quantum Community",
         "Quantum Use Cases"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
-      "source": "Google Blog AI",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google Research",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
       "date": "2026-12-08",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "summary": "Climate & Sustainability",
       "author": "",
       "categories": [
-        "Analytics",
-        "AI",
-        "Google Ads"
+        "Climate & Sustainability",
+        "Earth AI",
+        "Machine Intelligence",
+        "Open Source Models & Datasets"
       ],
-      "collected_at": "2026-12-15 17:41:44"
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "NVIDIA Blog",
@@ -529,7 +561,7 @@
         "OpenShell",
         "RTX Spark"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "Microsoft AI News",
@@ -544,20 +576,7 @@
         "Education",
         "Gaming"
       ],
-      "collected_at": "2026-12-15 17:41:53"
-    },
-    {
-      "source": "Microsoft AI News",
-      "title": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it [Read more]",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536073894462656512/",
-      "date": "2026-12-08",
-      "summary": "",
-      "author": "sbaynes",
-      "categories": [
-        "Company News",
-        "LinkedIn Post"
-      ],
-      "collected_at": "2026-12-15 17:41:53"
+      "collected_at": "2026-12-16 10:37:30"
     },
     {
       "source": "IBM Research",
@@ -571,7 +590,7 @@
         "News",
         "Semiconductors"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "IBM Research",
@@ -586,7 +605,7 @@
         "News",
         "Semiconductors"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "IBM Research",
@@ -601,22 +620,7 @@
         "Materials",
         "Sensing"
       ],
-      "collected_at": "2026-12-15 17:42:10"
-    },
-    {
-      "source": "Google Research",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-      "date": "2026-12-08",
-      "summary": "Climate & Sustainability",
-      "author": "",
-      "categories": [
-        "Climate & Sustainability",
-        "Earth AI",
-        "Machine Intelligence",
-        "Open Source Models & Datasets"
-      ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "NVIDIA Blog",
@@ -637,7 +641,7 @@
         "Robotics",
         "Simulation"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "NVIDIA Blog",
@@ -660,7 +664,7 @@
         "NVIDIA Halos",
         "NVIDIA NeMo"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "IBM Research",
@@ -675,7 +679,7 @@
         "Generative AI",
         "Technical note"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "IBM Research",
@@ -689,7 +693,21 @@
         "Hardware Technology",
         "Quantum Sensing"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
+    },
+    {
+      "source": "Google Research",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "date": "2026-12-04",
+      "summary": "General Science",
+      "author": "",
+      "categories": [
+        "General Science",
+        "Machine Intelligence",
+        "Natural Language Processing"
+      ],
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "Amazon Science",
@@ -699,7 +717,7 @@
       "summary": "Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "Amazon Science",
@@ -709,7 +727,7 @@
       "summary": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "IBM Research",
@@ -724,7 +742,7 @@
         "Research",
         "Trustworthy AI"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "IBM Research",
@@ -738,21 +756,21 @@
         "Generative AI",
         "Technical note"
       ],
-      "collected_at": "2026-12-15 17:42:10"
+      "collected_at": "2026-12-16 10:37:50"
     },
     {
       "source": "Google Research",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-      "date": "2026-12-04",
-      "summary": "General Science",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "date": "2026-12-03",
+      "summary": "Generative AI",
       "author": "",
       "categories": [
-        "General Science",
-        "Machine Intelligence",
-        "Natural Language Processing"
+        "Generative AI",
+        "Health & Bioscience",
+        "Machine Intelligence"
       ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "NVIDIA Blog",
@@ -770,7 +788,7 @@
         "GTC 2026",
         "NVIDIA Blackwell"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "NVIDIA Blog",
@@ -786,7 +804,7 @@
         "Events",
         "GTC 2026"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "NVIDIA Blog",
@@ -800,7 +818,7 @@
         "GTC 2026",
         "Quantum Computing"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "NVIDIA Blog",
@@ -817,21 +835,7 @@
         "Healthcare and Life Sciences",
         "Science"
       ],
-      "collected_at": "2026-12-15 17:41:40"
-    },
-    {
-      "source": "Google Research",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "date": "2026-12-03",
-      "summary": "Generative AI",
-      "author": "",
-      "categories": [
-        "Generative AI",
-        "Health & Bioscience",
-        "Machine Intelligence"
-      ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "NVIDIA Blog",
@@ -849,7 +853,7 @@
         "Open Source",
         "Quantum Computing"
       ],
-      "collected_at": "2026-12-15 17:41:40"
+      "collected_at": "2026-12-16 10:37:18"
     },
     {
       "source": "NVIDIA News",
@@ -861,7 +865,7 @@
       "categories": [
         "Blogs"
       ],
-      "collected_at": "2026-12-15 17:41:51"
+      "collected_at": "2026-12-16 10:37:29"
     },
     {
       "source": "NVIDIA News",
@@ -873,7 +877,7 @@
       "categories": [
         "Blogs"
       ],
-      "collected_at": "2026-12-15 17:41:51"
+      "collected_at": "2026-12-16 10:37:29"
     },
     {
       "source": "NVIDIA News",
@@ -885,29 +889,7 @@
       "categories": [
         "Blogs"
       ],
-      "collected_at": "2026-12-15 17:41:51"
-    },
-    {
-      "source": "Microsoft Research",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "date": "2026-11-30",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.",
-      "author": "Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan",
-      "categories": [
-        "Research Blog"
-      ],
-      "collected_at": "2026-12-15 17:41:42"
-    },
-    {
-      "source": "Amazon Science",
-      "title": "Toward sample-efficient agentic post-training",
-      "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
-      "date": "2026-11-30",
-      "summary": "Five lessons on helping agents learn more from every training run.",
-      "author": "",
-      "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:29"
     },
     {
       "source": "Google Research",
@@ -920,7 +902,29 @@
         "Climate & Sustainability",
         "Generative AI"
       ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:16"
+    },
+    {
+      "source": "Microsoft Research",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "date": "2026-11-30",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.",
+      "author": "Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan",
+      "categories": [
+        "Research Blog"
+      ],
+      "collected_at": "2026-12-16 10:37:21"
+    },
+    {
+      "source": "Amazon Science",
+      "title": "Toward sample-efficient agentic post-training",
+      "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
+      "date": "2026-11-30",
+      "summary": "Five lessons on helping agents learn more from every training run.",
+      "author": "",
+      "categories": [],
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "Google DeepMind",
@@ -932,7 +936,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "Google Research",
@@ -947,7 +951,7 @@
         "Machine Intelligence",
         "Natural Language Processing"
       ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "Amazon Science",
@@ -957,7 +961,7 @@
       "summary": "Viewing multirobot motion planning as an optimal-transport problem and using a Schrödinger bridge to approximate solutions enables near-optimal routing at fulfillment-center scale.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "Google Research",
@@ -969,7 +973,7 @@
       "categories": [
         "Algorithms & Theory"
       ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "DeepSeek Blog",
@@ -981,7 +985,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "Google Research",
@@ -996,7 +1000,19 @@
         "Natural Language Processing",
         "Speech Processing"
       ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:16"
+    },
+    {
+      "source": "Google Research",
+      "title": "A game you cannot win unless you have a quantum computer",
+      "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+      "date": "2026-11-19",
+      "summary": "Quantum",
+      "author": "",
+      "categories": [
+        "Quantum"
+      ],
+      "collected_at": "2026-12-16 10:37:16"
     },
     {
       "source": "LG AI Research",
@@ -1012,7 +1028,7 @@
         "EXAONE",
         "NEXUS"
       ],
-      "collected_at": "2026-12-15 17:41:58"
+      "collected_at": "2026-12-16 10:37:35"
     },
     {
       "source": "LG AI Research",
@@ -1028,19 +1044,7 @@
         "EXAONE",
         "NEXUS"
       ],
-      "collected_at": "2026-12-15 17:41:59"
-    },
-    {
-      "source": "Google Research",
-      "title": "A game you cannot win unless you have a quantum computer",
-      "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
-      "date": "2026-11-19",
-      "summary": "Quantum",
-      "author": "",
-      "categories": [
-        "Quantum"
-      ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:37"
     },
     {
       "source": "Amazon Science",
@@ -1050,7 +1054,7 @@
       "summary": "With new tools that make it easier to check mathematical proofs — even as they’re being constructed — AI is becoming a valuable partner in mathematical discovery.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "LG AI Research",
@@ -1066,7 +1070,7 @@
         "LG AI Research",
         "News"
       ],
-      "collected_at": "2026-12-15 17:41:58"
+      "collected_at": "2026-12-16 10:37:35"
     },
     {
       "source": "LG AI Research",
@@ -1082,7 +1086,7 @@
         "LG AI Research",
         "News"
       ],
-      "collected_at": "2026-12-15 17:41:59"
+      "collected_at": "2026-12-16 10:37:37"
     },
     {
       "source": "Microsoft Research",
@@ -1094,7 +1098,7 @@
       "categories": [
         "Microsoft Research Podcast"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "LG AI Research",
@@ -1110,7 +1114,7 @@
         "LLMs",
         "Multi-Agent Debate"
       ],
-      "collected_at": "2026-12-15 17:41:58"
+      "collected_at": "2026-12-16 10:37:35"
     },
     {
       "source": "LG AI Research",
@@ -1126,7 +1130,7 @@
         "LLMs",
         "Multi-Agent Debate"
       ],
-      "collected_at": "2026-12-15 17:41:59"
+      "collected_at": "2026-12-16 10:37:37"
     },
     {
       "source": "Microsoft Research",
@@ -1138,7 +1142,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Google DeepMind",
@@ -1150,22 +1154,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
-    },
-    {
-      "source": "Google Research",
-      "title": "Advancing science & engineering with Antigravity’s /teamwork",
-      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-      "date": "2026-11-13",
-      "summary": "Education Innovation",
-      "author": "",
-      "categories": [
-        "Education Innovation",
-        "General Science",
-        "Machine Intelligence",
-        "Natural Language Processing"
-      ],
-      "collected_at": "2026-12-15 17:41:38"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "Microsoft Research",
@@ -1177,7 +1166,7 @@
       "categories": [
         "Microsoft Research Podcast"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Amazon Science",
@@ -1187,7 +1176,7 @@
       "summary": "Static analysis of deployed networks helps reduce the risk that sensitive data leaks across partitions, supporting the security and reliability of global-scale networking.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:08"
+      "collected_at": "2026-12-16 10:37:48"
     },
     {
       "source": "Microsoft Research",
@@ -1199,7 +1188,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Google DeepMind",
@@ -1211,7 +1200,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "LG AI Research",
@@ -1227,7 +1216,7 @@
         "EXAONE API Platform",
         "EXAONE"
       ],
-      "collected_at": "2026-12-15 17:41:58"
+      "collected_at": "2026-12-16 10:37:35"
     },
     {
       "source": "LG AI Research",
@@ -1243,7 +1232,7 @@
         "EXAONE API Platform",
         "EXAONE"
       ],
-      "collected_at": "2026-12-15 17:41:59"
+      "collected_at": "2026-12-16 10:37:37"
     },
     {
       "source": "Microsoft Research",
@@ -1255,7 +1244,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Microsoft Research",
@@ -1267,7 +1256,7 @@
       "categories": [
         "Microsoft Research Podcast"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Microsoft Research",
@@ -1279,7 +1268,7 @@
       "categories": [
         "Research Blog"
       ],
-      "collected_at": "2026-12-15 17:41:42"
+      "collected_at": "2026-12-16 10:37:21"
     },
     {
       "source": "Google DeepMind",
@@ -1291,7 +1280,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "DeepSeek Blog",
@@ -1303,7 +1292,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "Google DeepMind",
@@ -1315,7 +1304,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "DeepSeek Blog",
@@ -1327,7 +1316,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "DeepSeek Blog",
@@ -1339,7 +1328,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "Google DeepMind",
@@ -1351,7 +1340,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "DeepSeek Blog",
@@ -1363,7 +1352,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "DeepSeek Blog",
@@ -1375,7 +1364,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "DeepSeek Blog",
@@ -1387,7 +1376,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "Google DeepMind",
@@ -1399,7 +1388,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "Google DeepMind",
@@ -1411,7 +1400,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "Google DeepMind",
@@ -1423,7 +1412,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "DeepSeek Blog",
@@ -1435,7 +1424,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "DeepSeek Blog",
@@ -1447,7 +1436,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "DeepSeek Blog",
@@ -1459,7 +1448,7 @@
       "categories": [
         "Blog"
       ],
-      "collected_at": "2026-12-15 17:42:06"
+      "collected_at": "2026-12-16 10:37:46"
     },
     {
       "source": "Google DeepMind",
@@ -1471,7 +1460,7 @@
       "categories": [
         "Research"
       ],
-      "collected_at": "2026-12-15 17:41:55"
+      "collected_at": "2026-12-16 10:37:32"
     },
     {
       "source": "Meta AI",
@@ -1481,7 +1470,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1491,7 +1480,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1501,7 +1490,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1511,7 +1500,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1521,7 +1510,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1531,7 +1520,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1541,7 +1530,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1551,7 +1540,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1561,7 +1550,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Meta AI",
@@ -1571,7 +1560,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:50"
+      "collected_at": "2026-12-16 10:37:27"
     },
     {
       "source": "Qwen",
@@ -1581,7 +1570,7 @@
       "summary": "Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering precise safety detection for both prompts and responses, complete with risk levels and categorized classifications for accurate moderation. Qwen3Guard achieves state-of-the-art...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1591,7 +1580,7 @@
       "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabiliti...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1601,7 +1590,7 @@
       "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”. The key features include: Superior Text Rendering: Qwen-Image excels at complex text rendering, including multi-line layouts, paragraph-level semantics, and fine-grained details. It supports both alphabetic...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1611,7 +1600,7 @@
       "summary": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased com...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1621,7 +1610,7 @@
       "summary": "DEMO API DISCORD Introduction Here we introduce the latest update of Qwen-MT (qwen-mt-turbo) via Qwen API. This update builds upon the powerful Qwen3, leveraging trillions multilingual and translation tokens to comprehensively enhance the model’s multilingual understanding and translation capabilities. By integrating reinforcement learning techniques, the model achieves significant improvements in translation accuracy and linguistic fluency. Key Features: Multilingual Support for 92 Languages...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1631,7 +1620,7 @@
       "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD Today, we’re announcing Qwen3-Coder, our most agentic code model to date. Qwen3-Coder is available in multiple sizes, but we’re excited to introduce its most powerful variant first: Qwen3-Coder-480B-A35B-Instruct — a 480B-parameter Mixture-of-Experts model with 35B active parameters which supports the context length of 256K tokens natively and 1M tokens with extrapolation methods, offering exceptional performance in both coding and agentic tasks. Qwen3-C...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1641,7 +1630,7 @@
       "summary": "API DISCORD Introduction Here we introduce the latest update of Qwen-TTS (qwen-tts-latest or qwen-tts-2025-05-22) through Qwen API . Trained on a large-scale dataset encompassing over millions of hours of speech, Qwen-TTS achieves human-level naturalness and expressiveness. Notably, Qwen-TTS automatically adjusts prosody, pacing, and emotional inflections in response to the input text. Notably, Qwen-TTS supports the generation of 3 Chinese dialects, including Pekingese, Shanghainese, and Sich...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1651,7 +1640,7 @@
       "summary": "QWEN CHAT DISCORD Introduction The evolution of multimodal large models is continually pushing the boundaries of what we believe technology can achieve. From the initial QwenVL to the latest Qwen2.5 VL, we have made progress in enhancing the model’s ability to understand image content. Today, we are excited to introduce a new model, Qwen VLo, a unified multimodal understanding and generation model. This newly upgraded model not only “understands” the world but also generates high-quality recr...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1661,7 +1650,7 @@
       "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD We release Qwen3 Embedding series, a new proprietary model of the Qwen model family. These models are specifically designed for text embedding, retrieval, and reranking tasks, built on the Qwen3 foundation model. Leveraging Qwen3’s robust multilingual text understanding capabilities, the series achieves state-of-the-art performance across multiple benchmarks for text embedding and reranking tasks. We have open-sourced this series of text embedding and re...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Qwen",
@@ -1671,7 +1660,7 @@
       "summary": "QWEN CHAT GitHub Hugging Face ModelScope Kaggle DEMO DISCORD Introduction Today, we are excited to announce the release of Qwen3, the latest addition to the Qwen family of large language models. Our flagship model, Qwen3-235B-A22B, achieves competitive results in benchmark evaluations of coding, math, general capabilities, etc., when compared to other top-tier models such as DeepSeek-R1, o1, o3-mini, Grok-3, and Gemini-2.5-Pro. Additionally, the small MoE model, Qwen3-30B-A3B, outcompetes QwQ...",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:42:03"
+      "collected_at": "2026-12-16 10:37:41"
     },
     {
       "source": "Anthropic",
@@ -1681,7 +1670,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1691,7 +1680,7 @@
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1701,7 +1690,17 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
+    },
+    {
+      "source": "Anthropic",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "date": "",
+      "summary": "",
+      "author": "",
+      "categories": [],
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1711,7 +1710,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1721,7 +1720,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1731,7 +1730,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1741,7 +1740,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1751,7 +1750,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     },
     {
       "source": "Anthropic",
@@ -1761,17 +1760,7 @@
       "summary": "",
       "author": "",
       "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
-    },
-    {
-      "source": "Anthropic",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "date": "",
-      "summary": "",
-      "author": "",
-      "categories": [],
-      "collected_at": "2026-12-15 17:41:46"
+      "collected_at": "2026-12-16 10:37:24"
     }
   ],
   "sources": [
@@ -1821,7 +1810,7 @@
       "name": "Google Research",
       "file": "sources/google-research.json",
       "total_articles": 50,
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-15",
       "preview_count": 10
     },
     {
@@ -1848,9 +1837,9 @@
     {
       "name": "Microsoft AI News",
       "file": "sources/microsoft-ai-news.json",
-      "total_articles": 6,
+      "total_articles": 5,
       "latest_date": "2026-12-14",
-      "preview_count": 6
+      "preview_count": 5
     },
     {
       "name": "Microsoft Research",
@@ -1877,7 +1866,7 @@
       "name": "OpenAI",
       "file": "sources/openai.json",
       "total_articles": 50,
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "preview_count": 10
     },
     {
